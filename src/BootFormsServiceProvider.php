@@ -2,8 +2,8 @@
 
 namespace TypiCMS\BootForms;
 
-use Illuminate\Contracts\Session\Session;
 use Illuminate\Contracts\Foundation\Application;
+use Illuminate\Contracts\Session\Session;
 use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\ServiceProvider;
 use TypiCMS\Form\ErrorStore\IlluminateErrorStore;
