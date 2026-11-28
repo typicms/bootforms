@@ -6,7 +6,7 @@ use Illuminate\View\ComponentAttributeBag;
 
 class ComponentSupport
 {
-    private const FLAG_METHODS = [
+    private const array FLAG_METHODS = [
         'required' => 'required',
         'disabled' => 'disabled',
         'readonly' => 'readonly',

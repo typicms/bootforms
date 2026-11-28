@@ -2,7 +2,9 @@
 
 namespace TypiCMS\BootForms\Elements;
 
-class OffsetFormGroup implements \Stringable
+use Stringable;
+
+class OffsetFormGroup implements Stringable
 {
     public function __construct(protected mixed $control, protected array $columnSizes) {}
 

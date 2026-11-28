@@ -2,9 +2,10 @@
 
 namespace TypiCMS\BootForms\Elements;
 
+use Stringable;
 use TypiCMS\Form\Elements\Element;
 
-class GroupWrapper implements \Stringable
+class GroupWrapper implements Stringable
 {
     protected Element $target;
 
