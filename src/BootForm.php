@@ -8,7 +8,9 @@ class BootForm
 {
     protected BasicFormBuilder $builder;
 
-    public function __construct(protected BasicFormBuilder $basicFormBuilder, protected HorizontalFormBuilder $horizontalFormBuilder) {}
+    public function __construct(protected BasicFormBuilder $basicFormBuilder, protected HorizontalFormBuilder $horizontalFormBuilder) {
+        $this->builder = $this->basicFormBuilder;
+    }
 
     public function open(): FormOpen
     {
